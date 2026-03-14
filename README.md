@@ -4,7 +4,6 @@ A clean and responsive personal portfolio website template/mock-up built with **
 
 ## Features ✨
 
-- Fully responsive design for mobile and desktop
 - Smooth scrolling navigation
 - Mock-up sections for:
   - About Me
